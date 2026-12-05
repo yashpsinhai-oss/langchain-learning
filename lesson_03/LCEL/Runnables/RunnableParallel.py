@@ -37,8 +37,8 @@ chain2=chat_prompt_template_sentiment | chat_model_abstraction | parser1
 # Each value must be a runnable (or a supported runnable-like callable).
 # Every branch receives the same input.
 runnable_chain=RunnableParallel({
-    "key1": chain1,
-    "key2": chain2
+    "summary": chain1,
+    "sentiment": chain2
 })
 # Each result is stored against its corresponding dictionary key.
 # The final output is a dictionary.
